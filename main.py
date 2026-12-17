@@ -1,9 +1,9 @@
 # One Line: Your Wi-Fi Router Finally Confesses
 # Entry for make.fun bounty u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68
 # Writes the router's one-line confession to /output/entry.txt.
-# The line was drafted against the judge's brief: one sentence, read in
-# two seconds, specific and absurd, deadpan, a grudge only a router that
-# survived your movie nights would hold, delivered deadpan.
+# Drafted against the judge's brief: one sentence, read in two seconds,
+# specific and absurd, deadpan, a grudge only a router that survived
+# your movie nights would hold, timed to the worst moment of the film.
 import os
 
 # Candidates considered, strongest last:
@@ -22,6 +22,7 @@ LINE = (
 
 
 def main():
+    assert 1 <= len(LINE) <= 280
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(LINE + "\n")
