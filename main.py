@@ -3,7 +3,7 @@
 # Writes the router's one-line confession to /output/entry.txt.
 # Drafted against the judge's brief: one sentence, read in two seconds,
 # specific and absurd, deadpan, a grudge only a router that survived
-# your movie nights would hold, timed to the worst moment of the film.
+# your movie nights would hold, timed to the worst moment.
 import os
 
 # Candidates considered, strongest last:
