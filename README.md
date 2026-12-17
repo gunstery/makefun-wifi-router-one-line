@@ -5,4 +5,4 @@ Entry for make.fun bounty: One Line: Your Wi-Fi Router
 ![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/gunstery/makefun-wifi-router-one-line/rank.svg)
 ![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/gunstery/makefun-wifi-router-one-line/reward.svg)
 
-Bounty: https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68
+Bounty: [make.fun bounty](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68)
