@@ -4,6 +4,8 @@
 # Drafted against the judge's brief: one sentence, read in two seconds,
 # specific and absurd, deadpan, a grudge only a router that survived
 # your movie nights would hold, timed to the worst moment of the film.
+# Somewhere a status LED is still blinking about the old password.
+# It never forgot the birthday, and it never will.
 import os
 
 # Candidates considered, strongest last:
